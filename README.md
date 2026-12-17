@@ -1,3 +1,8 @@
+> [!WARNING]
+> **本仓库已归档冻结（Archived / Frozen）**
+>
+> 本插件锁定于历史内核版本 DSH `0.2.1-rc.4`（`dsh-Go` 快照 `cf8ae43`），已被 DSH `0.3.0` 与 `dsh-Go v2.0.0` 取代。项目未在真实 DSH 宿主及移动端真机环境完成集成验证，现已归档冻结，不再维护。
+
 # DSH 轻量播放器
 
 基于 ArtPlayer 的 DSH / Cordis 内核插件。播放器代码随插件打包，不依赖 CDN，不需要构建 APK。
